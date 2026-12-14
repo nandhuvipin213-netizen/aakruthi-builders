@@ -2,7 +2,7 @@
 import { useState } from "react";
 
 function HomeView() {
-  const [activeCategory, setActiveCategory] = useState("All Views");
+  const [activeCategory,] = useState("All Views");
   const [activeView, setActiveView] = useState(0);
   const [nightMode, setNightMode] = useState(false);
 
@@ -89,7 +89,7 @@ function HomeView() {
     },
   ];
 
-  const categories = ["All Views", "Exterior", "Amenities", "Interiors"];
+ 
 
   const filteredViews =
     activeCategory === "All Views"
@@ -98,10 +98,10 @@ function HomeView() {
 
   const currentView = filteredViews[activeView] || filteredViews[0];
 
- const changeCategory = (category: string) => {
-  setActiveCategory(category);
-  setActiveView(0);
-};
+//  const changeCategory = (category: string) => {
+//   setActiveCategory(category);
+//   setActiveView(0);
+// };
 
 const changeView = (index: number) => {
   setActiveView(index);
