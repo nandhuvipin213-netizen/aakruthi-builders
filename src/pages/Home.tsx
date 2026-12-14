@@ -1,375 +1,376 @@
-
 function Home() {
-  // const developments = [
-  //   {
-  //     number: "01",
-  //     name: "Aristo Nova",
-  //     location: "Electronic City Vicinity",
-  //     description:
-  //       "Contemporary Vastu-led apartments engineered for generous natural daylight, cross-ventilation, and zero-dead-space everyday living.",
-  //   },
-  //   {
-  //     number: "02",
-  //     name: "Aristo Palm",
-  //     location: "Nature Inspired",
-  //     description:
-  //       "A beautiful blend of modern architecture, greenery and peaceful surroundings.",
-  //   },
-  //   {
-  //     number: "03",
-  //     name: "Aristo Pearl",
-  //     location: "Luxury Residences",
-  //     description:
-  //       "Thoughtfully designed homes with exceptional spaces for every generation.",
-  //   },
-  // ];
-
   const features = [
     {
       number: "01",
-      title: "Courtyard First Master Planning",
+      title: "Thoughtful Architecture",
       description:
-        "A central courtyard brings natural light, greenery and community living together.",
+        "Beautifully designed homes that combine modern architecture with practical everyday living.",
     },
     {
       number: "02",
-      title: "Vastu, Daylight & Cross-Ventilation",
+      title: "Vastu & Natural Light",
       description:
-        "Homes designed to welcome natural sunlight and fresh air throughout the day.",
+        "Homes planned around natural daylight, cross ventilation and Vastu principles.",
     },
     {
       number: "03",
-      title: "Thoughtful Spaces for Every Generation",
+      title: "Spaces for Everyone",
       description:
-        "Well-planned spaces that create comfort and convenience for every family member.",
+        "Comfortable spaces designed to support every generation of your family.",
     },
     {
       number: "04",
-      title: "Transparent Legal & Finance Support",
+      title: "Quality Construction",
       description:
-        "Complete guidance and assistance throughout your home-buying journey.",
+        "A commitment to quality materials, thoughtful planning and reliable construction.",
     },
   ];
 
   const gallery = [
     {
-      image:
-        "/images/about.jpg",
-      title: "Courtyard architecture · Daylight",
+      image: "/images/about.jpg",
+      title: "Courtyard architecture",
+      subtitle: "Spaces designed around light and openness.",
     },
     {
-      image:
-        "/images/features.jpg",
-      title: "Beautiful spaces · Modern living",
+      image: "/images/features.jpg",
+      title: "Beautiful spaces",
+      subtitle: "Modern design for everyday living.",
+    },
+    {
+      image: "/images/pool.jpg",
+      title: "Lifestyle amenities",
+      subtitle: "A better way to experience home.",
     },
   ];
-  return (
-    <main className="bg-transparent text-[#172437]">
 
+  const financePartners = [
+    "SBI",
+    "LIC HFL",
+    "AXIS BANK",
+    "ICICI BANK",
+    "DEUTSCHE BANK",
+  ];
+
+  return (
+    <main id="top" className="bg-[#f8f7f4] text-[#172437]">
       {/* HERO SECTION */}
-      <section className="relative min-h-[580px] flex items-center overflow-hidden">
+      <section className="relative min-h-[85vh] overflow-hidden">
         <img
           src="/images/home.jpg"
-          alt="Luxury residential architecture"
-          className="absolute inset-0 w-full h-full object-cover"
+          alt="Aakruthi residential development"
+          className="absolute inset-0 h-full w-full object-cover"
         />
 
-        <div className="absolute inset-0 bg-gradient-to-r from-[#101e30]/95 via-[#101e30]/70 to-[#101e30]/20" />
+        <div className="absolute inset-0 bg-[#101b2b]/55" />
 
-        <div className="relative z-10 max-w-7xl mx-auto w-full px-6 lg:px-12 py-20">
-          <div className="max-w-2xl">
-            <p className="text-[#d5b45b] uppercase tracking-[4px] text-xs mb-5">
-              Aakruthi presents · Signature living
+        <div className="relative z-10 mx-auto flex min-h-[85vh] max-w-7xl items-center px-6 py-24 md:px-12">
+          <div className="max-w-3xl text-white">
+            <p className="mb-6 text-sm uppercase tracking-[0.35em] text-[#d8bd83]">
+              Aakruthi Group of Companies
             </p>
 
-            <h1 className="font-serif text-5xl md:text-7xl leading-[1.12] text-white">
-              Courtyard homes crafted in
-              <span className="block italic text-[#d5b45b]">
-                Electronic City.
-              </span>
+            <h1 className="text-5xl font-light leading-tight md:text-7xl">
+              Homes with
+              <br />
+              <span className="font-semibold">room for life.</span>
             </h1>
 
-            <p className="text-gray-200 mt-6 max-w-lg leading-7 text-sm md:text-base">
-              Thoughtfully planned residences where architecture,
-              natural light, lush landscapes and meaningful community
-              living come together in harmony.
+            <p className="mt-7 max-w-xl text-base leading-8 text-white/80 md:text-lg">
+              Creating thoughtful living spaces that bring together
+              architecture, comfort and the little moments that make a house
+              feel like home.
             </p>
 
-            <div className="flex flex-wrap gap-4 mt-7 h-2">
+            <div className="mt-9 flex flex-wrap gap-4">
               <a
-                href="#developments"
-                className="bg-[#c5a34e] text-[#142236] px-7 py-3.5 text-xs font-semibold uppercase tracking-wider hover:bg-[#dfc477] transition"
+                href="/home-view"
+                className="bg-[#c5a66d] px-8 py-4 text-sm font-semibold text-[#172437] transition hover:bg-white"
               >
-                Explore developments →
+                Explore Our Homes
               </a>
 
               <a
-                href="#gallery"
-                className="border border-white/50 text-white px-7 py-3.5 text-xs font-semibold uppercase tracking-wider hover:bg-white hover:text-[#142236] transition"
+                href="/contact"
+                className="border border-white/70 px-8 py-4 text-sm font-semibold text-white transition hover:bg-white hover:text-[#172437]"
               >
-                Discover the place →
+                Enquire Now
               </a>
             </div>
           </div>
         </div>
       </section>
 
-      <div className="absolute bottom-0 left-0 right-0 bg-[#f7f4ec] text-black grid grid-cols-2 md:grid-cols-4 px-6 md:px-12 py-5 gap-4 ">
-        <div>
-            <p>Residential Portfolio</p>
-            <p>4+ Aristo Enclaves</p>
+      {/* INTRODUCTION SECTION */}
+      <section className="border-b border-[#172437]/10 bg-white">
+        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-8 px-6 py-12 md:grid-cols-4 md:px-12">
+          {[
+            "Thoughtful Planning",
+            "Quality Construction",
+            "Modern Architecture",
+            "Customer Commitment",
+          ].map((item) => (
+            <div key={item} className="text-center">
+              <p className="text-sm font-medium uppercase tracking-[0.15em] text-[#172437]">
+                {item}
+              </p>
+            </div>
+          ))}
         </div>
-        <div>
-            <p>Architectural Ethos</p>
-            <p>100% Vastu-Compliant</p>
-        </div>
-        <div>
-          <p>Prime Corridor</p>
-          <p>Electronic City Phase 1</p>
-        </div>
+      </section>
 
+      {/* ABOUT INTRODUCTION */}
+      <section className="mx-auto grid max-w-7xl items-center gap-14 px-6 py-24 md:grid-cols-2 md:px-12">
         <div>
-          <p>Approved Lenders</p>
-          <p>6+ Banking Partners</p>
-        </div>
-      </div>
+          <p className="mb-5 text-xs font-semibold uppercase tracking-[0.3em] text-[#b4935b]">
+            Who We Are
+          </p>
 
-      {/* ARISTO PORTFOLIO */}
-    <section id="developments" className="bg-[#fefdf8] font-['Segoe_UI',system-ui,sans-serif]">
-      <div className="max-w-[1245px] mx-auto px-5 sm:px-8 pt-[25px] pb-5">
-        {/* HEADER */}
-        <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-[30px]">
-          <div>
-            <p className="text-[11.5px] leading-4 font-bold uppercase tracking-[1.6px] text-[#73571a]">
-              The Aristo Portfolio
-            </p>
-            <h2 className="mt-1.5 font-[Georgia,serif] text-[#172232] text-4xl md:text-5xl lg:text-[64px] leading-none tracking-[-0.04em]">
-              Signature developments
-            </h2>
-          </div>
+          <h2 className="text-4xl font-light leading-tight md:text-5xl">
+            Building more than homes.
+            <span className="font-semibold"> Creating experiences.</span>
+          </h2>
+
+          <p className="mt-7 leading-8 text-[#68717c]">
+            Aakruthi Group of Companies is committed to creating homes that
+            reflect thoughtful design, functionality and quality. Every space
+            is planned with attention to detail, bringing together comfort,
+            natural light and a sense of belonging.
+          </p>
+
+          <p className="mt-5 leading-8 text-[#68717c]">
+            Our approach is rooted in understanding how people live and
+            creating environments that make everyday life better.
+          </p>
 
           <a
             href="/about"
-            className="self-start sm:self-auto text-[15px] font-bold text-[#172232] hover:text-[#73571a] transition-colors"
+            className="mt-9 inline-block border-b border-[#b4935b] pb-2 text-sm font-semibold uppercase tracking-widest text-[#172437] transition hover:text-[#b4935b]"
           >
-            About the builder →
+            Discover Aakruthi →
           </a>
         </div>
 
-        {/* FEATURED CARD */}
-        <article className="grid lg:grid-cols-[1.35fr_1fr] lg:h-[362px] bg-[#172232] border border-[#2a364a]">
-          {/* Image with navy strip above and below */}
-          <div className="h-[260px] sm:h-[360px] lg:h-full min-h-0 py-3">
-            <img
-              src="/images/pool.jpg"
-              alt="Aristo Marvel courtyard with pool, gardens and play area"
-              className="block w-full h-full object-cover"
-            />
-          </div>
+        <div className="relative">
+          <img
+            src="/images/about.jpg"
+            alt="Aakruthi architectural design"
+            className="h-[450px] w-full object-cover"
+          />
 
-          {/* Details */}
-          <div className="flex flex-col justify-center items-center px-6 py-9 lg:px-[52px] lg:py-0">
-            <p className="text-[11.5px] leading-4 font-bold uppercase tracking-[1.5px] text-[#edd196]">
-              Neeladri Layout · Electronic City Phase 1
-            </p>
+          <div className="absolute -bottom-5 -left-5 hidden h-32 w-32 border-b-4 border-l-4 border-[#c5a66d] md:block" />
+        </div>
+      </section>
 
-            <h3 className="mt-3 font-[Georgia,serif] text-4xl md:text-[54px] leading-[1.1] text-[#fefdf8]">
-              Aristo Marvel
-            </h3>
+      {/* PROJECT PORTFOLIO */}
+      <section className="bg-[#172437] px-6 py-24 text-white md:px-12">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-14 flex flex-col justify-between gap-6 md:flex-row md:items-end">
+            <div>
+              <p className="mb-5 text-xs uppercase tracking-[0.3em] text-[#c5a66d]">
+                Our Portfolio
+              </p>
 
-            <p className="mt-3 text-[13px] leading-5 font-bold tracking-[0.3px] text-[#dde1ee]">
-              2 &amp; 3 BHK · Six storeys and rooftop deck
-            </p>
-
-            <p className="mt-4 max-w-[400px] text-[15.5px] leading-[27px] text-[#dde1ee]">
-              Thoughtfully proportioned 2 and 3 BHK courtyard residences framed by
-              landscaped gardens, sunlit open-to-sky shafts, an open-air pool, and
-              a private clubhouse.
-            </p>
+              <h2 className="text-4xl font-light md:text-5xl">
+                Discover the <span className="font-semibold">Aristo</span>{" "}
+                collection.
+              </h2>
+            </div>
 
             <a
-              href="/gallery?project=Aristo%20Marvel"
-              className="mt-4 pb-1.5 border-b border-[#8a8062] text-[15px] font-bold text-[#edd196] hover:border-[#edd196] transition-colors"
+              href="/home-view"
+              className="w-fit border-b border-[#c5a66d] pb-2 text-sm uppercase tracking-widest text-[#e2c99a]"
             >
-              View Aristo Marvel renders →
+              View All Homes →
             </a>
           </div>
-        </article>
-      </div>
-    </section>
-  
 
+          <div className="grid gap-8 md:grid-cols-2">
+            <div className="relative min-h-[420px] overflow-hidden">
+              <img
+                src="/images/pool.jpg"
+                alt="Aristo residential development"
+                className="absolute inset-0 h-full w-full object-cover transition duration-700 hover:scale-105"
+              />
 
-      {/* LEADERSHIP TEAM */}
-      <section id="leadership" className="py-16 border-y border-[#e4dfd2]">
-        <div className="max-w-7xl mx-auto px-6 lg:px-12">
-          <div className="text-center max-w-2xl mx-auto mb-10">
-            <p className="text-[#b09242] uppercase tracking-[3px] text-xs mb-3">
-              The people behind Aakruthi
-            </p>
+              <div className="absolute inset-0 bg-gradient-to-t from-[#101b2b] via-transparent to-transparent" />
 
-            <h2 className="font-serif text-4xl md:text-5xl">
-              Meet Our Leadership
-            </h2>
+              <div className="absolute bottom-0 p-8">
+                <p className="mb-3 text-xs uppercase tracking-[0.25em] text-[#e2c99a]">
+                  Featured Development
+                </p>
 
-            <p className="text-gray-600 text-sm leading-7 mt-4">
-              Meet the people who contribute their experience,
-              vision and commitment towards creating thoughtfully
-              designed residential spaces.
-            </p>
+                <h3 className="text-3xl font-semibold">Aristo Marvel</h3>
+
+                <p className="mt-3 max-w-md text-sm leading-7 text-white/80">
+                  Thoughtfully designed residences that bring together
+                  contemporary architecture and comfortable living.
+                </p>
+
+                <a
+                  href="/home-view"
+                  className="mt-6 inline-block text-sm font-semibold text-[#e2c99a]"
+                >
+                  Explore Development →
+                </a>
+              </div>
+            </div>
+
+            <div className="grid gap-8">
+              {[
+                {
+                  name: "Aristo Nova",
+                  description: "Contemporary living with thoughtful planning.",
+                },
+                {
+                  name: "Aristo Palms",
+                  description: "A comfortable lifestyle with modern amenities.",
+                },
+                {
+                  name: "Aristo Pearl",
+                  description: "Designed for elegant everyday living.",
+                },
+              ].map((project) => (
+                <div
+                  key={project.name}
+                  className="flex flex-col justify-center border-b border-white/20 py-6"
+                >
+                  <h3 className="text-2xl font-light">{project.name}</h3>
+
+                  <p className="mt-3 text-sm leading-7 text-white/60">
+                    {project.description}
+                  </p>
+
+                  <a
+                    href="/home-view"
+                    className="mt-4 text-sm text-[#e2c99a]"
+                  >
+                    Discover More →
+                  </a>
+                </div>
+              ))}
+            </div>
           </div>
+        </div>
+      </section>
+
+      {/* LEADERSHIP SECTION */}
+      <section className="mx-auto max-w-7xl px-6 py-24 md:px-12">
+        <div className="mx-auto max-w-3xl text-center">
+          <p className="mb-5 text-xs uppercase tracking-[0.3em] text-[#b4935b]">
+            The People Behind Aakruthi
+          </p>
+
+          <h2 className="text-4xl font-light leading-tight md:text-5xl">
+            Leadership with a
+            <span className="font-semibold"> vision.</span>
+          </h2>
+
+          <p className="mt-7 leading-8 text-[#68717c]">
+            Our leadership brings together experience, commitment and a shared
+            vision to create meaningful spaces and lasting relationships.
+          </p>
+
+          <a
+            href="/about"
+            className="mt-8 inline-block border-b border-[#b4935b] pb-2 text-sm font-semibold uppercase tracking-widest"
+          >
+            Meet Our Leadership →
+          </a>
         </div>
       </section>
 
       {/* GALLERY SECTION */}
-      <section id="gallery" className="py-16 ">
-        <div className="max-w-7xl mx-auto px-6 lg:px-12 ">
-          <div className="mb-8">
-            <p className="text-[#b09242] text-xs uppercase tracking-[3px] mb-3">
-              A different kind of living
+      <section className="bg-[#eeece6] px-6 py-24 md:px-12">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-12">
+            <p className="mb-5 text-xs uppercase tracking-[0.3em] text-[#b4935b]">
+              A Glimpse of Our World
             </p>
 
-            <h2 className="font-serif text-4xl md:text-5xl">
-              From daylight to dusk
+            <h2 className="text-4xl font-light md:text-5xl">
+              Spaces that inspire.
             </h2>
           </div>
 
-          <div className=" flex space-y-6 grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 grid justfy-center items-center">             {gallery.map((item, index) => (
-              <div key={item.title} className="flex flex-col justify-center items-center">
-                <div className="relative h-[280px] md:h-[450px] overflow-hidden gap-2.5">
+          <div className="grid gap-6 md:grid-cols-3">
+            {gallery.map((item) => (
+              <div key={item.title} className="group">
+                <div className="overflow-hidden">
                   <img
                     src={item.image}
                     alt={item.title}
-                    className="w-full h-full object-cover hover:scale-105 transition duration-700"
+                    className="h-[300px] w-full object-cover transition duration-700 group-hover:scale-105"
                   />
-
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
-
-                  {index === 1 && (
-                    <p className="absolute bottom-7 left-7 text-white text-2xl md:text-4xl tracking-[5px] font-serif">
-                      ARISTO MARVEL
-                    </p>
-                  )}
                 </div>
 
-                <p className="text-xs mt-3 text-[#555]">
-                  {item.title}
+                <h3 className="mt-6 text-xl font-semibold">{item.title}</h3>
+
+                <p className="mt-2 text-sm leading-7 text-[#68717c]">
+                  {item.subtitle}
                 </p>
               </div>
             ))}
           </div>
-
-          <div className="text-right mt-6">
-            <a
-              href="#contact"
-              className="text-xs uppercase tracking-widest border-b border-[#b09242] pb-2"
-            >
-              Open the full gallery →
-            </a>
-          </div>
         </div>
       </section>
 
-      {/* LIFESTYLE SECTION */}
-     <section className="py-16 max-w-7xl mx-auto px-6 lg:px-12 ">
-        <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-start">
-          {/* LEFT: text + main image */}
-          <div>
-            <p className="text-[#b09242] uppercase tracking-[3px] text-xs mb-3">
-              The courtyard advantage
-            </p>
+      {/* FEATURES SECTION */}
+      <section className="mx-auto max-w-7xl px-6 py-24 md:px-12">
+        <div className="mb-14 max-w-3xl">
+          <p className="mb-5 text-xs uppercase tracking-[0.3em] text-[#b4935b]">
+            The Aakruthi Difference
+          </p>
 
-            <h2 className="font-serif text-4xl md:text-5xl">
-              Designed for life around the courtyard.
-            </h2>
+          <h2 className="text-4xl font-light leading-tight md:text-5xl">
+            The details that make
+            <span className="font-semibold"> a difference.</span>
+          </h2>
+        </div>
 
-            <p className="text-gray-600 text-sm leading-7 mt-4">
-              More than just a home, it is a thoughtfully planned
-              living experience. Discover open green spaces,
-              welcoming surroundings and spaces designed for
-              meaningful everyday moments.
-            </p>
-
-            <a
-              href="#contact"
-              className="inline-block mt-5 border-b border-[#b09242] pb-2 text-xs uppercase tracking-widest hover:text-[#b09242] transition"
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+          {features.map((feature) => (
+            <div
+              key={feature.number}
+              className="border-t border-[#c5a66d] pt-7"
             >
-              Explore our philosophy →
-            </a>
+              <p className="text-sm text-[#b4935b]">{feature.number}</p>
 
-            <div className="mt-8 h-[260px] md:h-[420px] overflow-hidden">
-              <img
-                src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1600"
-                alt="Beautiful courtyard architecture"
-                className="w-full h-full object-cover"
-              />
+              <h3 className="mt-5 text-xl font-semibold">{feature.title}</h3>
+
+              <p className="mt-4 text-sm leading-7 text-[#68717c]">
+                {feature.description}
+              </p>
             </div>
-          </div>
-
-          {/* RIGHT: features */}
-          <div className="space-y-3">
-            {features.map((item) => (
-              <div
-                key={item.number}
-                className="grid grid-cols-[36px_1fr] items-start gap-4 py-5 border-b border-[#e4dfd2]"
-              >
-                <div className="border border-[#142337] text-[#142337] w-9 h-9 flex items-center justify-center text-sm">
-                  {item.number}
-                </div>
-
-                <div>
-                  <h3 className="font-serif text-xl md:text-2xl">
-                    {item.title}
-                  </h3>
-
-                  <p className="text-gray-500 text-sm mt-1 leading-6">
-                    {item.description}
-                  </p>
-
-                  <p className="text-[#b09242] text-[10px] uppercase tracking-widest mt-3">
-                    Thoughtfully designed
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
+          ))}
         </div>
       </section>
 
       {/* FINANCE PARTNERS */}
-     <section className="bg-[#f7f5ed] py-14 lg:py-20 font-['Segoe_UI',system-ui,sans-serif]">
-        <div className="max-w-[1260px] mx-auto px-6 lg:px-10 grid lg:grid-cols-[1fr_1.285fr] gap-10 items-center">
-          {/* LEFT: text */}
-          <div>
-            <p className="text-[11.5px] leading-4 font-bold uppercase tracking-[1.6px] text-[#7a5a17]">
-              Seamless financing
-            </p>
+      <section className="bg-white px-6 py-20 md:px-12">
+        <div className="mx-auto max-w-7xl text-center">
+          <p className="mb-5 text-xs uppercase tracking-[0.3em] text-[#b4935b]">
+            Home Finance
+          </p>
 
-            <h2 className="mt-3 max-w-[390px] font-[Georgia,serif] text-4xl md:text-[51px] leading-[1.04] tracking-[-0.04em] text-[#172232]">
-              Approved home finance partners
-            </h2>
+          <h2 className="text-3xl font-light md:text-4xl">
+            Making your home journey easier.
+          </h2>
 
-            <p className="mt-4 max-w-[375px] text-[15.5px] leading-[26px] text-[#4b5563]">
-              Pre-vetted project documentation for smooth loan processing with
-              leading financial institutions.
-            </p>
-          </div>
+          <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-[#68717c]">
+            We work with leading financial institutions to help make your
+            home-buying journey more convenient.
+          </p>
 
-          {/* RIGHT: bank grid */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 border-t border-l border-[#dedbd0]">
-            {[
-              "State Bank of India",
-              "LIC Housing Finance",
-              "Axis Bank",
-              "ICICI Bank",
-              "ING Vysya Bank",
-              "Deutsche Bank",
-            ].map((bank) => (
+          <div className="mt-12 grid grid-cols-2 gap-6 md:grid-cols-5">
+            {financePartners.map((partner) => (
               <div
-                key={bank}
-                className="h-[65px] flex items-center justify-center px-3 bg-[#fefdf8] border-r border-b border-[#dedbd0] text-center"
+                key={partner}
+                className="flex min-h-20 items-center justify-center border border-[#172437]/10 px-4"
               >
-                <p className="text-sm font-bold text-[#111e33]">{bank}</p>
+                <span className="text-sm font-semibold tracking-wider text-[#172437]">
+                  {partner}
+                </span>
               </div>
             ))}
           </div>
@@ -377,201 +378,179 @@ function Home() {
       </section>
 
       {/* ENQUIRY SECTION */}
-      <section id="contact" className="py-16 border-t border-[#e4dfd2]">
-        <div className="max-w-7xl mx-auto px-6 lg:px-12">
-          <p className="text-[#c5a34e] text-xs uppercase tracking-[3px] mb-3">
-            Visit us & experience
-          </p>
+      <section className="bg-[#eeece6] px-6 py-24 md:px-12">
+        <div className="mx-auto grid max-w-7xl gap-12 md:grid-cols-2 md:items-center">
+          <div>
+            <p className="mb-5 text-xs uppercase tracking-[0.3em] text-[#b4935b]">
+              Let's Connect
+            </p>
 
-          <h2 className="font-serif text-4xl md:text-6xl max-w-2xl">
-            Come see it for yourself.
-          </h2>
+            <h2 className="text-4xl font-light leading-tight md:text-5xl">
+              Your next chapter
+              <span className="font-semibold"> starts here.</span>
+            </h2>
 
-          <p className="text-gray-600 text-sm leading-7 mt-4 max-w-lg">
-            Discover a home that brings architecture,
-            comfort and thoughtful living together.
-            Your next chapter begins here.
-          </p>
+            <p className="mt-7 max-w-lg leading-8 text-[#68717c]">
+              Have a question or looking for your dream home? Our team would
+              love to hear from you. Get in touch and let's begin a
+              conversation.
+            </p>
 
-          <div className="flex flex-wrap gap-4 mt-7">
             <a
-              href="mailto:info@aakruthi.com"
-              className="border border-[#c5a34e] text-[#142337] px-7 py-3.5 text-xs uppercase tracking-widest hover:bg-[#c5a34e] transition"
+              href="/contact"
+              className="mt-9 inline-block bg-[#172437] px-8 py-4 text-sm font-semibold text-white transition hover:bg-[#b4935b]"
             >
-              Enquire now →
+              Make an Enquiry →
             </a>
+          </div>
+
+          <div className="border border-[#172437]/10 bg-white p-8 md:p-12">
+            <h3 className="text-2xl font-semibold">Get in touch</h3>
+
+            <p className="mt-4 text-sm leading-7 text-[#68717c]">
+              Connect with our team for project details, site visits and
+              enquiries.
+            </p>
 
             <a
-              href="#developments"
-              className="border border-[#142337]/40 px-7 py-3.5 text-xs uppercase tracking-widest hover:border-[#c5a34e] transition"
+              href="/contact"
+              className="mt-8 inline-block border-b border-[#b4935b] pb-2 text-sm font-semibold uppercase tracking-widest"
             >
-              Browse homes →
+              Contact Aakruthi →
             </a>
           </div>
         </div>
       </section>
 
-     
-      {/* VISIT US CTA + FOOTER */}
-      <footer className="bg-[#101d2d] text-white">
+      {/* FINAL CTA */}
+      <section className="bg-[#172437] px-6 py-20 text-center text-white md:px-12">
+        <p className="mb-5 text-xs uppercase tracking-[0.3em] text-[#c5a66d]">
+          Aakruthi Group of Companies
+        </p>
 
-        {/* FINAL CTA */}
-        <section className="max-w-7xl mx-auto px-6 lg:px-12 py-20">
-          <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-10">
+        <h2 className="text-4xl font-light md:text-5xl">
+          Come see it for yourself.
+        </h2>
 
-            <div>
-              <p className="text-[#d5b45b] uppercase tracking-[3px] text-xs font-semibold mb-4">
-                <span className="inline-block w-8 h-px bg-[#d5b45b] mr-3 align-middle" />
-                Visit us in Bengaluru
-              </p>
+        <p className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-white/60">
+          Discover thoughtfully designed homes and find a space that feels
+          right for you.
+        </p>
 
-              <h2 className="font-serif text-4xl md:text-6xl lg:text-7xl leading-tight">
-                Come see it{" "}
-                <span className="italic text-[#e7c77e]">
-                  for yourself.
-                </span>
-              </h2>
+        <div className="mt-9 flex flex-wrap justify-center gap-4">
+          <a
+            href="/contact"
+            className="bg-[#c5a66d] px-8 py-4 text-sm font-semibold text-[#172437] transition hover:bg-white"
+          >
+            Enquire Now
+          </a>
 
-              <p className="text-gray-300 text-sm md:text-lg leading-8 mt-4 max-w-xl">
-                Request model floor plans, brochures, or a guided
-                walkthrough at Electronic City Phase 1.
-              </p>
-            </div>
+          <a
+            href="/home-view"
+            className="border border-white/50 px-8 py-4 text-sm font-semibold text-white transition hover:bg-white hover:text-[#172437]"
+          >
+            Explore Homes
+          </a>
+        </div>
+      </section>
 
-            <div className="flex flex-wrap gap-4 shrink-0">
-              <a
-                href="/contact"
-                className="bg-[#c5a34e] text-[#101d2d] px-7 py-5 text-sm font-semibold hover:bg-[#dfc477] transition"
-              >
-                Enquire now <span className="ml-4">→</span>
+      {/* FOOTER */}
+      <footer className="bg-[#101b2b] px-6 pb-8 pt-16 text-white md:px-12">
+        <div className="mx-auto grid max-w-7xl gap-12 md:grid-cols-3">
+          {/* COMPANY */}
+          <div>
+            <img
+              src="/images/logo.jpg"
+              alt="Aakruthi Group of Companies"
+              className="mb-6 h-16 w-auto object-contain"
+            />
+
+            <p className="max-w-sm text-sm leading-7 text-white/60">
+              Aakruthi Group of Companies is dedicated to creating thoughtfully
+              designed homes that bring together quality, comfort and
+              meaningful living.
+            </p>
+
+            <p className="mt-7 text-xs uppercase tracking-widest text-[#c5a66d]">
+              Enriching Humanity
+            </p>
+          </div>
+
+          {/* EXPLORE */}
+          <div>
+            <h3 className="mb-7 text-sm font-semibold uppercase tracking-[0.2em]">
+              Explore
+            </h3>
+
+            <div className="flex flex-col gap-4 text-sm text-white/60">
+              <a href="/" className="transition hover:text-[#c5a66d]">
+                Home
+              </a>
+
+              <a href="/about" className="transition hover:text-[#c5a66d]">
+                About Us
+              </a>
+
+              <a href="/features" className="transition hover:text-[#c5a66d]">
+                Features
               </a>
 
               <a
                 href="/home-view"
-                className="border border-white/30 text-white px-7 py-5 text-sm font-semibold hover:bg-white hover:text-[#101d2d] transition"
+                className="transition hover:text-[#c5a66d]"
               >
-                Home views <span className="ml-2">↗</span>
+                Home Views
+              </a>
+
+              <a href="/contact" className="transition hover:text-[#c5a66d]">
+                Contact
               </a>
             </div>
-
           </div>
-        </section>
 
-        {/* DIVIDER */}
-        <div className="max-w-7xl mx-auto px-6 lg:px-12">
-          <div className="border-t border-white/15" />
-        </div>
+          {/* OFFICE */}
+          <div>
+            <h3 className="mb-7 text-sm font-semibold uppercase tracking-[0.2em]">
+              Bengaluru Office
+            </h3>
 
-        {/* FOOTER CONTENT */}
-        <section className="max-w-7xl mx-auto px-6 lg:px-12 py-14">
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-[1.5fr_0.8fr_1.2fr] gap-12 lg:gap-20">
-
-            {/* COMPANY DETAILS */}
-            <div>
-              <img
-                src="/images/logo.jpg"
-                alt="Aakruthi Group of Companies"
-                className="w-44 h-auto object-contain mb-5"
-              />
-
-              <p className="text-gray-300 text-sm leading-8 max-w-md">
-                Vastu-compliant residential communities in
-                South Bengaluru crafted with enduring
-                architectural proportion.
-              </p>
-
-              <p className="text-[#e7c77e] text-sm leading-7 mt-5">
-                Approved lenders: SBI · LIC HFL · Axis · ICICI · Deutsche Bank
-              </p>
-            </div>
-
-            {/* EXPLORE LINKS */}
-            <div>
-              <h3 className="font-serif text-2xl mb-7">
-                Explore
-              </h3>
-
-              <ul className="space-y-4 text-gray-300 text-sm">
-                <li>
-                  <a href="/" className="hover:text-[#d5b45b] transition">
-                    Home
-                  </a>
-                </li>
-
-                <li>
-                  <a href="/about" className="hover:text-[#d5b45b] transition">
-                    About Us
-                  </a>
-                </li>
-
-                <li>
-                  <a href="/features" className="hover:text-[#d5b45b] transition">
-                    Features & Specs
-                  </a>
-                </li>
-
-                <li>
-                  <a href="/home-view" className="hover:text-[#d5b45b] transition">
-                    Home Views
-                  </a>
-                </li>
-
-                <li>
-                  <a href="/contact" className="hover:text-[#d5b45b] transition">
-                    Contact
-                  </a>
-                </li>
-              </ul>
-            </div>
-
-            {/* OFFICE ADDRESS */}
-            <div>
-              <h3 className="font-serif text-2xl mb-7">
-                Bengaluru Office
-              </h3>
-
-              <p className="text-gray-300 text-sm leading-8">
-                10th Cross Road, Neeladri Layout,
-                <br />
-                Electronic City Phase 1, Hosur Road,
-                <br />
-                Bengaluru – 560100
-              </p>
-
-              <a
-                href="https://www.google.com/maps/search/?api=1&query=10th+Cross+Road+Neeladri+Layout+Electronic+City+Phase+1+Bengaluru+560100"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block mt-5 text-[#e7c77e] text-sm font-semibold border-b border-white/30 pb-1 hover:text-white transition"
-              >
-                Open in Google Maps ↗
-              </a>
-            </div>
-
-          </div>
-        </section>
-
-        {/* BOTTOM COPYRIGHT */}
-        <div className="max-w-7xl mx-auto px-6 lg:px-12">
-          <div className="border-t border-white/15 py-7 flex flex-col md:flex-row justify-between items-center gap-5">
-
-            <p className="text-gray-400 text-sm">
-              © 2026 Aakruthi Group of Companies · Enriching Humanity
+            <p className="text-sm leading-8 text-white/60">
+              10th Cross Road,
+              <br />
+              Neeladri Layout,
+              <br />
+              Electronic City Phase 1,
+              <br />
+              Hosur Road,
+              <br />
+              Bengaluru – 560100.
             </p>
 
             <a
-              href="#top"
-              className="border border-white/25 px-5 py-3 text-[#e7c77e] text-xs font-semibold hover:bg-[#c5a34e] hover:text-[#101d2d] transition"
+              href="https://www.google.com/maps/search/?api=1&query=Neeladri+Layout+Electronic+City+Phase+1+Bengaluru"
+              target="_blank"
+              rel="noreferrer"
+              className="mt-5 inline-block text-sm text-[#c5a66d] hover:text-white"
             >
-              Back to top ↑
+              View on Google Maps →
             </a>
-
           </div>
         </div>
 
-      </footer>
+        {/* COPYRIGHT */}
+        <div className="mx-auto mt-16 flex max-w-7xl flex-col justify-between gap-5 border-t border-white/10 pt-7 text-xs text-white/40 md:flex-row">
+          <p>
+            © 2026 Aakruthi Group of Companies. All rights reserved.
+          </p>
 
+          <a
+            href="#top"
+            className="transition hover:text-[#c5a66d]"
+          >
+            Back to Top ↑
+          </a>
+        </div>
+      </footer>
     </main>
   );
 }
