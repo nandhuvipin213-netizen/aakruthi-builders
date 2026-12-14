@@ -161,7 +161,7 @@ function About() {
         </div>
 
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-          {leaders.map((leader, index) => (
+          {leaders.map((leader) => (
             <div
               key={leader.name}
               className="group bg-[#fffdf9] transition duration-300 hover:-translate-y-2"

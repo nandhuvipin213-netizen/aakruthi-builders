@@ -1,28 +1,28 @@
 
 function Home() {
-  const developments = [
-    {
-      number: "01",
-      name: "Aristo Nova",
-      location: "Electronic City Vicinity",
-      description:
-        "Contemporary Vastu-led apartments engineered for generous natural daylight, cross-ventilation, and zero-dead-space everyday living.",
-    },
-    {
-      number: "02",
-      name: "Aristo Palm",
-      location: "Nature Inspired",
-      description:
-        "A beautiful blend of modern architecture, greenery and peaceful surroundings.",
-    },
-    {
-      number: "03",
-      name: "Aristo Pearl",
-      location: "Luxury Residences",
-      description:
-        "Thoughtfully designed homes with exceptional spaces for every generation.",
-    },
-  ];
+  // const developments = [
+  //   {
+  //     number: "01",
+  //     name: "Aristo Nova",
+  //     location: "Electronic City Vicinity",
+  //     description:
+  //       "Contemporary Vastu-led apartments engineered for generous natural daylight, cross-ventilation, and zero-dead-space everyday living.",
+  //   },
+  //   {
+  //     number: "02",
+  //     name: "Aristo Palm",
+  //     location: "Nature Inspired",
+  //     description:
+  //       "A beautiful blend of modern architecture, greenery and peaceful surroundings.",
+  //   },
+  //   {
+  //     number: "03",
+  //     name: "Aristo Pearl",
+  //     location: "Luxury Residences",
+  //     description:
+  //       "Thoughtfully designed homes with exceptional spaces for every generation.",
+  //   },
+  // ];
 
   const features = [
     {
