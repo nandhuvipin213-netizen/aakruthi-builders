@@ -63,36 +63,6 @@ function Home() {
       title: "Beautiful spaces · Modern living",
     },
   ];
-
-  const leaders = [
-      {
-    name: "Mahaboob Sharif",
-    role: "Director",
-    image: "/images/mahaboob.jpeg",
-  },
-   {
-    name: "TARUN CHOUDHARY",
-    role: "Managing Director",
-    image: "/images/tarun.jpg",
-  },
-  {
-    name: "N Bharggav Adithya",
-    role: "Associate Director",
-    image: "/images/bharggav.jpeg",
-  },
-  {
-    name: "Nayaz Khan",
-    role: "Associate Director",
-    image: "/images/nayaz.jpeg",
-  },
-  {
-    name: "Narasimha",
-    role: "Associate Director",
-    image: "/images/narasimha.jpeg",
-  },
- 
-];
-
   return (
     <main className="bg-transparent text-[#172437]">
 
@@ -125,7 +95,7 @@ function Home() {
               living come together in harmony.
             </p>
 
-            <div className="flex flex-wrap gap-4 mt-7">
+            <div className="flex flex-wrap gap-4 mt-7 h-2">
               <a
                 href="#developments"
                 className="bg-[#c5a34e] text-[#142236] px-7 py-3.5 text-xs font-semibold uppercase tracking-wider hover:bg-[#dfc477] transition"
@@ -142,98 +112,93 @@ function Home() {
             </div>
           </div>
         </div>
-
-        <div className="absolute bottom-0 left-0 right-0 bg-[#122136]/90 text-white grid grid-cols-2 md:grid-cols-4 px-6 md:px-12 py-5 gap-4">
-          {[
-            ["01", "Thoughtful Architecture"],
-            ["02", "Premium Residences"],
-            ["03", "Nature Inspired Living"],
-            ["04", "Trusted Development"],
-          ].map(([number, title]) => (
-            <div key={number} className="border-l border-[#c5a34e] pl-4">
-              <p className="text-[#c5a34e] text-xs">{number}</p>
-              <p className="text-xs md:text-sm mt-1">{title}</p>
-            </div>
-          ))}
-        </div>
       </section>
 
-      {/* ARISTO PORTFOLIO */}
-      <section
-        id="developments"
-        className="max-w-7xl mx-auto px-6 lg:px-12 py-16"
-      >
-        <div className="mb-8">
-          <p className="text-[#b09242] uppercase tracking-[3px] text-xs mb-2">
-            Exclusive properties
-          </p>
-
-          <h2 className="font-serif text-4xl md:text-5xl">
-            The Aristo Portfolio
-          </h2>
+      <div className="absolute bottom-0 left-0 right-0 bg-[#f7f4ec] text-black grid grid-cols-2 md:grid-cols-4 px-6 md:px-12 py-5 gap-4 ">
+        <div>
+            <p>Residential Portfolio</p>
+            <p>4+ Aristo Enclaves</p>
+        </div>
+        <div>
+            <p>Architectural Ethos</p>
+            <p>100% Vastu-Compliant</p>
+        </div>
+        <div>
+          <p>Prime Corridor</p>
+          <p>Electronic City Phase 1</p>
         </div>
 
-        {/* ARISTO NOVA */}
-        <div className="grid md:grid-cols-2 gap-8 items-center">
-          <div className="h-[280px] md:h-[400px] overflow-hidden">
+        <div>
+          <p>Approved Lenders</p>
+          <p>6+ Banking Partners</p>
+        </div>
+      </div>
+
+      {/* ARISTO PORTFOLIO */}
+    <section id="developments" className="bg-[#fefdf8] font-['Segoe_UI',system-ui,sans-serif]">
+      <div className="max-w-[1245px] mx-auto px-5 sm:px-8 pt-[25px] pb-5">
+        {/* HEADER */}
+        <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 mb-[30px]">
+          <div>
+            <p className="text-[11.5px] leading-4 font-bold uppercase tracking-[1.6px] text-[#73571a]">
+              The Aristo Portfolio
+            </p>
+            <h2 className="mt-1.5 font-[Georgia,serif] text-[#172232] text-4xl md:text-5xl lg:text-[64px] leading-none tracking-[-0.04em]">
+              Signature developments
+            </h2>
+          </div>
+
+          <a
+            href="/about"
+            className="self-start sm:self-auto text-[15px] font-bold text-[#172232] hover:text-[#73571a] transition-colors"
+          >
+            About the builder →
+          </a>
+        </div>
+
+        {/* FEATURED CARD */}
+        <article className="grid lg:grid-cols-[1.35fr_1fr] lg:h-[362px] bg-[#172232] border border-[#2a364a]">
+          {/* Image with navy strip above and below */}
+          <div className="h-[260px] sm:h-[360px] lg:h-full min-h-0 py-3">
             <img
-              src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=1400"
-              alt="Aristo Nova residential development"
-              className="w-full h-full object-cover"
+              src="/images/pool.jpg"
+              alt="Aristo Marvel courtyard with pool, gardens and play area"
+              className="block w-full h-full object-cover"
             />
           </div>
 
-          <div className="py-5 md:py-8">
-            <p className="text-[#b09242] uppercase tracking-[3px] text-xs mb-4">
-              Electronic City Vicinity
+          {/* Details */}
+          <div className="flex flex-col justify-center items-center px-6 py-9 lg:px-[52px] lg:py-0">
+            <p className="text-[11.5px] leading-4 font-bold uppercase tracking-[1.5px] text-[#edd196]">
+              Neeladri Layout · Electronic City Phase 1
             </p>
 
-            <h3 className="font-serif text-4xl md:text-5xl mb-5">
-              Aristo Nova
+            <h3 className="mt-3 font-[Georgia,serif] text-4xl md:text-[54px] leading-[1.1] text-[#fefdf8]">
+              Aristo Marvel
             </h3>
 
-            <p className="text-gray-600 text-sm md:text-base leading-7 max-w-lg">
-              Contemporary Vastu-led apartments engineered for
-              generous natural daylight, cross-ventilation, and
-              zero-dead-space everyday living.
+            <p className="mt-3 text-[13px] leading-5 font-bold tracking-[0.3px] text-[#dde1ee]">
+              2 &amp; 3 BHK · Six storeys and rooftop deck
+            </p>
+
+            <p className="mt-4 max-w-[400px] text-[15.5px] leading-[27px] text-[#dde1ee]">
+              Thoughtfully proportioned 2 and 3 BHK courtyard residences framed by
+              landscaped gardens, sunlit open-to-sky shafts, an open-air pool, and
+              a private clubhouse.
             </p>
 
             <a
-              href="/contact?project=Aristo%20Nova"
-              className="inline-block mt-7 border-b border-[#b09242] pb-2 text-xs uppercase tracking-widest hover:text-[#b09242] transition"
+              href="/gallery?project=Aristo%20Marvel"
+              className="mt-4 pb-1.5 border-b border-[#8a8062] text-[15px] font-bold text-[#edd196] hover:border-[#edd196] transition-colors"
             >
-              Enquire about Aristo Nova →
+              View Aristo Marvel renders →
             </a>
           </div>
-        </div>
+        </article>
+      </div>
+    </section>
+  
 
-        {/* OTHER DEVELOPMENTS */}
-        <div className="grid sm:grid-cols-2 lg:grid-cols-2 gap-8 mt-12">
-          {developments.slice(1).map((item) => (
-            <div
-              key={item.number}
-              className="border-t border-[#ded9ca] pt-5 hover:-translate-y-1 transition duration-300"
-            >
-              <p className="text-[#b09242] text-xs">{item.location}</p>
-
-              <h3 className="font-serif text-3xl mt-3">
-                {item.name}
-              </h3>
-
-              <p className="text-gray-600 text-sm leading-7 mt-3">
-                {item.description}
-              </p>
-
-              <a
-                href="#contact"
-                className="inline-block mt-5 text-xs uppercase tracking-widest border-b border-[#b09242] pb-2"
-              >
-                Explore property →
-              </a>
-            </div>
-          ))}
-        </div>
-      </section>
 
       {/* LEADERSHIP TEAM */}
       <section id="leadership" className="py-16 border-y border-[#e4dfd2]">
@@ -253,48 +218,12 @@ function Home() {
               designed residential spaces.
             </p>
           </div>
-
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-7 max-w-5xl mx-auto">
-            {leaders.map((leader, index) => (
-              <div
-                key={leader.name}
-                className="group text-center"
-              >
-                <div className="relative h-[320px] md:h-[350px] overflow-hidden bg-[#f1eee6]">
-                  <img
-                    src={leader.image}
-                    alt={leader.name}
-                    onError={(e) => {
-                      e.currentTarget.style.display = "none";
-                    }}
-                    className="w-full h-full object-cover object-top group-hover:scale-105 transition duration-700"
-                  />
-
-                  <div className="absolute inset-0 border border-[#c5a34e]/0 group-hover:border-[#c5a34e] transition duration-300 pointer-events-none" />
-                </div>
-
-                <div className="pt-5">
-                  <p className="text-[#b09242] text-xs tracking-[2px] mb-2">
-                    0{index + 1}
-                  </p>
-
-                  <h3 className="font-serif text-2xl">
-                    {leader.name}
-                  </h3>
-
-                  <p className="text-gray-500 text-xs uppercase tracking-[2px] mt-2">
-                    {leader.role}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 
       {/* GALLERY SECTION */}
-      <section id="gallery" className="py-16">
-        <div className="max-w-7xl mx-auto px-6 lg:px-12">
+      <section id="gallery" className="py-16 ">
+        <div className="max-w-7xl mx-auto px-6 lg:px-12 ">
           <div className="mb-8">
             <p className="text-[#b09242] text-xs uppercase tracking-[3px] mb-3">
               A different kind of living
@@ -305,10 +234,9 @@ function Home() {
             </h2>
           </div>
 
-          <div className=" flex space-y-6 grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 grid items-center ">
-            {gallery.map((item, index) => (
-              <div key={item.title}>
-                <div className="relative h-[280px] md:h-[450px] overflow-hidden">
+          <div className=" flex space-y-6 grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 grid justfy-center items-center">             {gallery.map((item, index) => (
+              <div key={item.title} className="flex flex-col justify-center items-center">
+                <div className="relative h-[280px] md:h-[450px] overflow-hidden gap-2.5">
                   <img
                     src={item.image}
                     alt={item.title}
@@ -343,98 +271,107 @@ function Home() {
       </section>
 
       {/* LIFESTYLE SECTION */}
-      <section className="py-16 max-w-7xl mx-auto px-6 lg:px-12">
-        <div className="max-w-2xl mb-8">
-          <p className="text-[#b09242] uppercase tracking-[3px] text-xs mb-3">
-            The courtyard advantage
-          </p>
+     <section className="py-16 max-w-7xl mx-auto px-6 lg:px-12 ">
+        <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-start">
+          {/* LEFT: text + main image */}
+          <div>
+            <p className="text-[#b09242] uppercase tracking-[3px] text-xs mb-3">
+              The courtyard advantage
+            </p>
 
-          <h2 className="font-serif text-4xl md:text-5xl">
-            Designed for life around the courtyard.
-          </h2>
+            <h2 className="font-serif text-4xl md:text-5xl">
+              Designed for life around the courtyard.
+            </h2>
 
-          <p className="text-gray-600 text-sm leading-7 mt-4">
-            More than just a home, it is a thoughtfully planned
-            living experience. Discover open green spaces,
-            welcoming surroundings and spaces designed for
-            meaningful everyday moments.
-          </p>
+            <p className="text-gray-600 text-sm leading-7 mt-4">
+              More than just a home, it is a thoughtfully planned
+              living experience. Discover open green spaces,
+              welcoming surroundings and spaces designed for
+              meaningful everyday moments.
+            </p>
 
-          <a
-            href="#contact"
-            className="inline-block mt-5 border-b border-[#b09242] pb-2 text-xs uppercase tracking-widest hover:text-[#b09242] transition"
-          >
-            Explore our philosophy →
-          </a>
-        </div>
-
-        <div className="h-[260px] md:h-[420px] overflow-hidden">
-          <img
-            src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1600"
-            alt="Beautiful courtyard architecture"
-            className="w-full h-full object-cover"
-          />
-        </div>
-
-        <div className="mt-7 space-y-3">
-          {features.map((item) => (
-            <div
-              key={item.number}
-              className="grid md:grid-cols-[60px_1fr_160px] items-center gap-4 p-5 border-b border-[#e4dfd2]"
+            <a
+              href="#contact"
+              className="inline-block mt-5 border-b border-[#b09242] pb-2 text-xs uppercase tracking-widest hover:text-[#b09242] transition"
             >
-              <div className="border border-[#142337] text-[#142337] w-9 h-9 flex items-center justify-center text-sm">
-                {item.number}
-              </div>
+              Explore our philosophy →
+            </a>
 
-              <div>
-                <h3 className="font-serif text-xl md:text-2xl">
-                  {item.title}
-                </h3>
-
-                <p className="text-gray-500 text-sm mt-1 leading-6">
-                  {item.description}
-                </p>
-              </div>
-
-              <p className="text-[#b09242] text-[10px] uppercase tracking-widest">
-                Thoughtfully designed
-              </p>
+            <div className="mt-8 h-[260px] md:h-[420px] overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1600"
+                alt="Beautiful courtyard architecture"
+                className="w-full h-full object-cover"
+              />
             </div>
-          ))}
+          </div>
+
+          {/* RIGHT: features */}
+          <div className="space-y-3">
+            {features.map((item) => (
+              <div
+                key={item.number}
+                className="grid grid-cols-[36px_1fr] items-start gap-4 py-5 border-b border-[#e4dfd2]"
+              >
+                <div className="border border-[#142337] text-[#142337] w-9 h-9 flex items-center justify-center text-sm">
+                  {item.number}
+                </div>
+
+                <div>
+                  <h3 className="font-serif text-xl md:text-2xl">
+                    {item.title}
+                  </h3>
+
+                  <p className="text-gray-500 text-sm mt-1 leading-6">
+                    {item.description}
+                  </p>
+
+                  <p className="text-[#b09242] text-[10px] uppercase tracking-widest mt-3">
+                    Thoughtfully designed
+                  </p>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
       {/* FINANCE PARTNERS */}
-      <section className="py-14">
-        <div className="max-w-7xl mx-auto px-6 lg:px-12">
-          <div className="max-w-xl mb-7">
-            <p className="text-[#b09242] uppercase tracking-[3px] text-xs mb-3">
-              Approved partners
+     <section className="bg-[#f7f5ed] py-14 lg:py-20 font-['Segoe_UI',system-ui,sans-serif]">
+        <div className="max-w-[1260px] mx-auto px-6 lg:px-10 grid lg:grid-cols-[1fr_1.285fr] gap-10 items-center">
+          {/* LEFT: text */}
+          <div>
+            <p className="text-[11.5px] leading-4 font-bold uppercase tracking-[1.6px] text-[#7a5a17]">
+              Seamless financing
             </p>
 
-            <h2 className="font-serif text-4xl">
+            <h2 className="mt-3 max-w-[390px] font-[Georgia,serif] text-4xl md:text-[51px] leading-[1.04] tracking-[-0.04em] text-[#172232]">
               Approved home finance partners
             </h2>
 
-            <p className="text-gray-600 text-sm mt-3 leading-7">
-              Move towards your dream home with guidance
-              and support from our home finance partners.
+            <p className="mt-4 max-w-[375px] text-[15.5px] leading-[26px] text-[#4b5563]">
+              Pre-vetted project documentation for smooth loan processing with
+              leading financial institutions.
             </p>
           </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 border-y border-[#e0dccf]">
-            {["SBI Bank", "LIC Housing Finance", "Axis Bank", "HDFC Bank"].map(
-              (bank) => (
-                <div
-                  key={bank}
-                  className="min-h-24 flex items-center justify-center p-4 border-r border-b border-[#e0dccf] text-center"
-                >
-                  <p className="font-serif font-semibold text-sm md:text-base">
-                    {bank}
-                  </p>
-                </div>
-              )
-            )}
+          {/* RIGHT: bank grid */}
+          <div className="grid grid-cols-2 sm:grid-cols-3 border-t border-l border-[#dedbd0]">
+            {[
+              "State Bank of India",
+              "LIC Housing Finance",
+              "Axis Bank",
+              "ICICI Bank",
+              "ING Vysya Bank",
+              "Deutsche Bank",
+            ].map((bank) => (
+              <div
+                key={bank}
+                className="h-[65px] flex items-center justify-center px-3 bg-[#fefdf8] border-r border-b border-[#dedbd0] text-center"
+              >
+                <p className="text-sm font-bold text-[#111e33]">{bank}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>

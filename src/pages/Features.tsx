@@ -2,64 +2,62 @@
 import { useState } from "react";
 
 function Features() {
-    const [view, setView] = useState("Day");
-    const [plan, setPlan] = useState("2 BHK");
+    const [view, setView] = useState<"Day" | "Night">("Day");
+    const [plan, setPlan] = useState<"2 BHK" | "3 BHK">("2 BHK");
 
+    // DESIGN FEATURES
     const designFeatures = [
         {
             number: "01",
             title: "Courtyard-first planning",
             description:
-                "Thoughtfully planned open spaces that bring nature, light and community together.",
+                "Landscaped courtyards and perimeter roads give residents shared green spaces.",
         },
         {
             number: "02",
             title: "Vastu, light and air",
             description:
-                "Homes designed to embrace natural daylight and cross ventilation.",
+                "Vastu-led layouts, fewer shared walls and open-to-sky shafts support daylight and cross-ventilation.",
         },
         {
             number: "03",
             title: "Spaces for all ages",
             description:
-                "Comfortable spaces that support every generation of your family.",
+                "Children’s play, exercise and quiet seating are planned into the community.",
         },
         {
             number: "04",
             title: "Legal and lender review",
             description:
-                "Transparent documentation and trusted financial assistance.",
+                "Aakruthi lists project vetting and finance pre-approvals. Ask the team for current documentation.",
         },
     ];
 
+    // GALLERY IMAGES
     const galleryImages = [
         {
-            image:
-                "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900",
+            image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900",
             title: "Courtyard facade",
         },
         {
-            image:
-                "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900",
+            image: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900",
             title: "Garden courtyard",
         },
         {
-            image:
-                "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900",
+            image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900",
             title: "Modern architecture",
         },
         {
-            image:
-                "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=900",
+            image: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=900",
             title: "Beautiful residences",
         },
         {
-            image:
-                "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900",
+            image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900",
             title: "Premium living",
         },
     ];
 
+    // MATERIALS AND FINISHES
     const materials = [
         {
             title: "Flooring & surfaces",
@@ -103,6 +101,7 @@ function Features() {
         },
     ];
 
+    // INFRASTRUCTURE AND SAFETY
     const facilities = [
         "24/7 security and surveillance",
         "Fire safety measures",
@@ -119,7 +118,7 @@ function Features() {
     return (
         <main className="bg-[#f8f6ef] text-[#172438]">
 
-            {/* HERO */}
+            {/* HERO SECTION */}
             <section className="max-w-7xl mx-auto px-6 lg:px-12 pt-16 pb-20">
                 <div className="grid lg:grid-cols-2 gap-12 items-center">
 
@@ -169,6 +168,7 @@ function Features() {
                             <p className="text-[#d0b45f] text-[9px] uppercase tracking-[3px]">
                                 Designed around you
                             </p>
+
                             <p className="font-serif text-xl mt-2">
                                 Architecture meets everyday living.
                             </p>
@@ -200,56 +200,61 @@ function Features() {
                 </div>
             </section>
 
-            {/* WHAT GUIDES THE DESIGN */}
-            <section id="design" className="max-w-7xl mx-auto px-6 lg:px-12 py-24">
+            {/* DESIGN PHILOSOPHY */}
+            <section
+                id="design"
+                className="bg-[#fefdf8] font-['Segoe_UI',system-ui,sans-serif]"
+            >
+                <div className="max-w-[1252px] mx-auto px-6 lg:px-9 pt-9 pb-9">
 
-                <p className="text-[#ad9146] uppercase tracking-[3px] text-[10px]">
-                    Thoughtful architecture
-                </p>
-
-                <h2 className="font-serif text-4xl md:text-5xl mt-3">
-                    What guides the design
-                </h2>
-
-                <p className="text-gray-500 text-sm mt-5 max-w-xl leading-7">
-                    Every decision is guided by the idea of creating
-                    homes that feel comfortable, functional and
-                    connected to nature.
-                </p>
-
-                <div className="grid sm:grid-cols-4 gap-4 mt-10 ">
-
-                    {designFeatures.map((item) => (
-                        <div
-                            key={item.number}
-                            className="bg-[#fbfaf5] border border-[#e5dfd1] p-7 hover:border-[#b99a4d] transition"
-                        >
-                            <div className="bg-[#142337] text-[#d5b45b] w-9 h-9 flex items-center justify-center text-xs">
-                                {item.number}
-                            </div>
-
-                            <h3 className="font-serif text-xl mt-6">
-                                {item.title}
-                            </h3>
-
-                            <p className="text-gray-500 text-sm leading-7 mt-3">
-                                {item.description}
+                    <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-5 mb-8">
+                        <div>
+                            <p className="flex items-center gap-2.5 text-[13px] leading-[18px] font-bold uppercase tracking-[2px] text-[#4b5666]">
+                                <span className="w-6 h-px bg-[#c5a050]" />
+                                Design philosophy
                             </p>
-                        </div>
-                    ))}
 
+                            <h2 className="mt-2.5 font-[Georgia,serif] text-4xl md:text-[65px] leading-none tracking-[-0.047em] text-[#172232]">
+                                What guides the design
+                            </h2>
+                        </div>
+
+                        <p className="max-w-[345px] lg:max-w-[361px] lg:pr-4 lg:-mb-1 text-[15px] leading-[25px] text-[#4b5563]">
+                            Four foundational engineering principles applied
+                            across every residential enclave in Electronic City.
+                        </p>
+                    </div>
+
+                    <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-[18px]">
+
+                        {designFeatures.map((item) => (
+                            <div
+                                key={item.number}
+                                className="min-h-[209px] bg-[#f7f5ed] border border-[#dcd7c8] border-t-[3px] border-t-[#c5a050] px-5 pt-6 pb-6"
+                            >
+                                <div className="w-9 h-9 flex items-center justify-center bg-[#172232] font-[Georgia,serif] text-sm text-[#edd196]">
+                                    {item.number}
+                                </div>
+
+                                <h3 className="mt-3.5 font-[Georgia,serif] text-[21px] leading-7 text-[#111b2b]">
+                                    {item.title}
+                                </h3>
+
+                                <p className="mt-2.5 text-sm leading-[23.5px] text-[#4b5563]">
+                                    {item.description}
+                                </p>
+                            </div>
+                        ))}
+
+                    </div>
                 </div>
             </section>
-
-            {/* DAYLIGHT GALLERY */}
 
             {/* DAYLIGHT GALLERY */}
             <section className="bg-[#122136] text-white py-14 md:py-16">
                 <div className="max-w-[1440px] mx-auto px-5 md:px-8 lg:px-12">
 
-                    {/* SECTION HEADING */}
                     <div className="flex flex-wrap justify-between items-end gap-5 mb-8">
-
                         <div>
                             <p className="text-[#d2b35c] uppercase tracking-[3px] text-[10px]">
                                 Architecture and atmosphere
@@ -262,32 +267,33 @@ function Features() {
 
                         {/* DAY / NIGHT BUTTONS */}
                         <div className="flex gap-2">
-                            {["Day", "Night"].map((item) => (
+                            {(["Day", "Night"] as const).map((item) => (
                                 <button
                                     key={item}
                                     onClick={() => setView(item)}
-                                    className={`px-5 py-3 text-xs transition ${view === item
+                                    className={`px-5 py-3 text-xs transition ${
+                                        view === item
                                             ? "bg-[#c5a34e] text-[#142337]"
                                             : "border border-white/30 text-white hover:border-[#c5a34e]"
-                                        }`}
+                                    }`}
                                 >
                                     {item} view
                                 </button>
                             ))}
                         </div>
-
                     </div>
 
-                    {/* LEFT THUMBNAILS + RIGHT MAIN IMAGE */}
                     <div className="grid lg:grid-cols-[0.75fr_2fr] gap-5">
 
-                        {/* LEFT SIDE - SMALL IMAGES */}
+                        {/* LEFT THUMBNAILS */}
                         <div className="grid grid-cols-2 lg:grid-cols-1 gap-3">
 
                             {galleryImages.map((item, index) => (
                                 <button
                                     key={item.title}
-                                    onClick={() => setView(index % 2 === 0 ? "Day" : "Night")}
+                                    onClick={() =>
+                                        setView(index % 2 === 0 ? "Day" : "Night")
+                                    }
                                     className="group relative text-left overflow-hidden"
                                 >
                                     <img
@@ -306,7 +312,7 @@ function Features() {
 
                         </div>
 
-                        {/* RIGHT SIDE - LARGE MAIN IMAGE */}
+                        {/* MAIN IMAGE */}
                         <div className="relative min-h-[350px] md:min-h-[480px] lg:min-h-full overflow-hidden">
 
                             <img
@@ -316,15 +322,14 @@ function Features() {
                                         : "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600"
                                 }
                                 alt={`Residence ${view} view`}
-                                className={`absolute inset-0 w-full h-full object-cover transition duration-500 ${view === "Night" ? "brightness-75" : ""
-                                    }`}
+                                className={`absolute inset-0 w-full h-full object-cover transition duration-500 ${
+                                    view === "Night" ? "brightness-75" : ""
+                                }`}
                             />
 
                             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
 
-                            {/* IMAGE CAPTION */}
                             <div className="absolute bottom-0 left-0 right-0 p-6 md:p-10">
-
                                 <div className="flex justify-between items-end gap-4">
 
                                     <div>
@@ -348,20 +353,15 @@ function Features() {
                                     </span>
 
                                 </div>
-
                             </div>
 
                         </div>
-
                     </div>
-
                 </div>
             </section>
 
-
             {/* LIFE BEYOND YOUR DOOR */}
             <section className="max-w-7xl mx-auto px-6 lg:px-12 py-24">
-
                 <div className="grid lg:grid-cols-2 gap-10 items-center">
 
                     <div className="overflow-hidden">
@@ -429,9 +429,8 @@ function Features() {
                     </h2>
 
                     <p className="text-gray-500 text-sm mt-5 max-w-xl leading-7">
-                        Carefully considered materials and finishes
-                        that bring durability, comfort and elegance
-                        into everyday living.
+                        Carefully considered materials and finishes that bring
+                        durability, comfort and elegance into everyday living.
                     </p>
 
                     <div className="grid sm:grid-cols-2 gap-5 mt-10">
@@ -481,8 +480,8 @@ function Features() {
                 </h2>
 
                 <p className="text-gray-500 text-sm mt-5 max-w-xl leading-7">
-                    Thoughtful infrastructure and essential provisions
-                    designed to make everyday life comfortable and secure.
+                    Thoughtful infrastructure and essential provisions designed
+                    to make everyday life comfortable and secure.
                 </p>
 
                 <div className="grid sm:grid-cols-2 gap-3 mt-10">
@@ -516,21 +515,21 @@ function Features() {
                     </h2>
 
                     <p className="text-gray-500 text-sm mt-5 max-w-2xl leading-7">
-                        Discover intelligently planned layouts that
-                        balance private spaces, shared living areas
-                        and everyday functionality.
+                        Discover intelligently planned layouts that balance
+                        private spaces, shared living areas and everyday functionality.
                     </p>
 
                     <div className="flex gap-3 mt-8">
 
-                        {["2 BHK", "3 BHK"].map((item) => (
+                        {(["2 BHK", "3 BHK"] as const).map((item) => (
                             <button
                                 key={item}
                                 onClick={() => setPlan(item)}
-                                className={`px-7 py-3 text-xs transition ${plan === item
+                                className={`px-7 py-3 text-xs transition ${
+                                    plan === item
                                         ? "bg-[#142337] text-white"
                                         : "border border-[#142337]/30 text-[#142337]"
-                                    }`}
+                                }`}
                             >
                                 {item}
                             </button>
@@ -569,7 +568,8 @@ function Features() {
                         </div>
 
                         <p className="text-gray-500 text-xs mt-5">
-                            {plan} · Illustrative design reference. Replace with the approved architectural floor plan.
+                            {plan} · Illustrative design reference. Replace with
+                            the approved architectural floor plan.
                         </p>
 
                     </div>
@@ -607,8 +607,8 @@ function Features() {
                         </h2>
 
                         <p className="text-gray-300 text-sm leading-7 mt-5 max-w-md">
-                            Explore thoughtfully designed residences
-                            and experience a lifestyle created around you.
+                            Explore thoughtfully designed residences and
+                            experience a lifestyle created around you.
                         </p>
 
                         <div className="flex flex-wrap gap-3 mt-8">

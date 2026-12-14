@@ -1,8 +1,46 @@
 import { Link } from "react-router-dom";
-function About() {
-    return(
-        <main className="bg-[#f7f4ec] text-[#172234]">
 
+function About() {
+  const leaders = [
+    {
+      name: "Tarun Kumar Choudhary",
+      role: "Managing Director",
+      image: "/images/tarun.jpg",
+      description:
+        "Leads company strategy, land acquisition and architectural quality across Aakruthi’s Bengaluru developments.",
+    },
+    {
+      name: "Mahaboob Sharif",
+      role: "Director",
+      image: "/images/mahaboob.jpeg",
+      description:
+        "Oversees engineering, project delivery and the customer experience across the Aristo communities.",
+    },
+    {
+      name: "Narasimha",
+      role: "Associate Director",
+      image: "/images/narasimha.jpeg",
+      description:
+        "Contributes to the company's development initiatives and supports the growth of the Aristo portfolio.",
+    },
+    {
+      name: "N Bharggav Adithya",
+      role: "Associate Director",
+      image: "/images/bharggav.jpeg",
+      description:
+        "Supports the company's strategic direction and development activities across its residential projects.",
+    },
+    {
+      name: "Nayaz Khan",
+      role: "Associate Director",
+      image: "/images/nayaz.jpeg",
+      description:
+        "Contributes to project coordination and the continued development of Aakruthi communities.",
+    },
+  ];
+
+  return (
+    <main className="bg-[#f7f4ec] text-[#172234]">
       {/* HERO SECTION */}
       <section className="grid min-h-[750px] items-center gap-12 px-6 py-16 md:px-12 lg:grid-cols-[0.85fr_1.15fr] lg:px-14 lg:py-20">
         <div>
@@ -104,44 +142,55 @@ function About() {
         </div>
       </section>
 
-      {/* LEADERSHIP */}
-      <section className="grid gap-12 px-6 py-24 md:px-12 lg:grid-cols-[0.8fr_1.2fr] lg:px-14">
-        <div>
+      {/* LEADERSHIP TEAM */}
+      <section className="px-6 py-24 md:px-12 lg:px-14">
+        <div className="mb-14">
+          <p className="mb-5 text-sm font-bold tracking-[3px] text-[#86601d]">
+            THE PEOPLE BEHIND AAKRUTHI
+          </p>
+
           <h2 className="font-serif text-6xl tracking-[-2px] md:text-7xl">
-            Leadership
+            Our Leadership
           </h2>
+
+          <p className="mt-6 max-w-2xl text-lg leading-9 text-[#586477]">
+            Guided by experience, vision and a commitment to quality, our
+            leadership team works together to create thoughtful residential
+            communities.
+          </p>
         </div>
 
-        <div className="grid gap-5 md:grid-cols-2">
-          <div className="border-t-4 border-[#cba653] bg-[#fffdf9] p-8">
-            <p className="mb-4 text-sm font-bold tracking-[2px] text-[#86601d]">
-              MANAGING DIRECTOR
-            </p>
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          {leaders.map((leader, index) => (
+            <div
+              key={leader.name}
+              className="group bg-[#fffdf9] transition duration-300 hover:-translate-y-2"
+            >
+              <div className="overflow-hidden bg-[#e8e3d8]">
+                <img
+                  src={leader.image}
+                  alt={leader.name}
+                  className="h-[380px] w-full object-cover object-top transition duration-500 group-hover:scale-105"
+                />
+              </div>
 
-            <h3 className="font-serif text-4xl leading-tight">
-              Tarun Kumar Choudhary
-            </h3>
+              <div className="border-t-4 border-[#cba653] p-7">
+                <p className="mb-3 text-xs font-bold tracking-[2px] text-[#86601d]">
+                  {leader.role.toUpperCase()}
+                </p>
 
-            <p className="mt-6 text-lg leading-9">
-              Leads company strategy, land acquisition and architectural
-              quality across Aakruthi’s Bengaluru developments.
-            </p>
-          </div>
+                <h3 className="font-serif text-3xl leading-tight">
+                  {leader.name}
+                </h3>
 
-          <div className="border-t-4 border-[#cba653] bg-[#fffdf9] p-8">
-            <p className="mb-4 text-sm font-bold tracking-[2px] text-[#86601d]">
-              DIRECTOR
-            </p>
+                <p className="mt-5 text-base leading-8 text-[#586477]">
+                  {leader.description}
+                </p>
 
-            <h3 className="font-serif text-4xl leading-tight">
-              Mahaboob Sharif
-            </h3>
-
-            <p className="mt-6 text-lg leading-9">
-              Oversees engineering, project delivery and the customer
-              experience across the Aristo communities.
-            </p>
-          </div>
+                <div className="mt-6 h-px w-12 bg-[#cba653] transition-all duration-300 group-hover:w-20" />
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 
@@ -389,7 +438,7 @@ function About() {
         </footer>
       </section>
     </main>
-    )
+  );
 }
 
 export default About;
